@@ -2,7 +2,9 @@
 
 I'm Lukas – **Software Engieneer** / **Tech Leader** from 🇵🇱 Poland / 🇵🇹 Portugal.
 
-With over **15 years** of my 💻 **commercial experience**, I've had the pleasure of working with **corporates**, **software houses**, as well as **dynamically scaled startups**. I would say that my best environment to exist and thrive is an early / greenfield stage - less structured with multiple roles assigned.
+Along with my **long-staning commercial experience**, I've had a pleasure of working with **corporates**, **software houses**, as well as **dynamically scaled startups**. I would say that my best environment to exist and thrive is an early / greenfield stage - less structured with multiple roles assigned.
+
+I'm currently running a small software studio called [vue.house](https://vue.house) where - among others - we're building [DocLayer](https://github.com/vuehouse/doclayer) - The Smart Content Framework powered by Nuxt. It's free and OSS, give it a try, it's great. 😅
 
 You can reach me out via [LinkedIn](https://linkedin.com/in/lukasborawski), [Twitter](https://twitter.com/lukasborawski), or [Bluesky](https://bsky.app/profile/lukasborawski.bsky.social). 
 
